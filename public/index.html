@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ollama Cloud Web Client</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="background-decor">
+        <div class="circle circle-1"></div>
+        <div class="circle circle-2"></div>
+    </div>
+    
+    <div class="container">
+        <header class="app-header">
+            <h1>Ollama <span class="accent-text">Cloud</span></h1>
+            <p>Direct API web chat console</p>
+        </header>
+
+        <main class="chat-wrapper">
+            <div class="control-panel">
+                <div class="select-wrapper">
+                    <label for="model-select">Choose Model</label>
+                    <select id="model-select">
+                        <option value="gpt-oss:120b-cloud">gpt-oss:120b-cloud</option>
+                        <option value="gemma4:31b-cloud">gemma4:31b-cloud</option>
+                        <option value="gemma4:cloud">gemma4:cloud</option>
+                        <option value="minimax-m3:cloud">minimax-m3:cloud</option>
+                    </select>
+                </div>
+                <button id="clear-btn" class="secondary-btn">Clear Chat</button>
+            </div>
+
+            <div class="chat-container" id="chat-container">
+                <div class="welcome-message" id="welcome-message">
+                    <div class="welcome-icon">⚡</div>
+                    <h2>Welcome to Ollama Cloud Chat</h2>
+                    <p>Select a model from the dropdown above and send a message to start chatting.</p>
+                </div>
+            </div>
+
+            <form class="input-form" id="input-form">
+                <input type="text" id="user-input" placeholder="Type a message..." required autocomplete="off">
+                <button type="submit" id="send-btn" class="primary-btn">
+                    <span>Send</span>
+                    <svg class="send-icon" viewBox="0 0 24 24" width="20" height="20">
+                        <path fill="currentColor" d="M2,21L23,12L2,3V10L17,12L2,14V21Z" />
+                    </svg>
+                </button>
+            </form>
+        </main>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
