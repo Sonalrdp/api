@@ -1,2 +1,3 @@
-# Ignore local configuration containing the Ollama Cloud API key
 .env
+node_modules/
+
